@@ -15,3 +15,9 @@
 2. Fix any duplicate `PRODUCT_COPY_FILES`, missing-module, or property errors found during the first full build.
 3. Check vendor API 29 VINTF and SELinux compatibility against Android 11.
 4. Confirm camera, audio, Wi-Fi, sensors, and display service dependencies after first boot.
+
+## 2026-12-08: Published to the user's vendor fork
+
+- Pushed branch `lineage-18.1` to `ikaris375/acer-t482l-vendor` over the user's configured GitHub SSH key.
+- Published commit: `9ac20ff` (`Document T482L LineageOS 18.1 vendor setup`). The branch retains the upstream vendor commits in its history; the local `upstream` remote remains `codebht/android_vendor_acer_T482L`.
+- The branch adds documentation only; no proprietary blob contents were changed. Any Android 11 compatibility fixes should be recorded here and tested before calling this vendor tree build-ready.

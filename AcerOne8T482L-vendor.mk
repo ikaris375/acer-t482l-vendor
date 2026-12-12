@@ -987,7 +987,4 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_vendor.mediatek.hardware.power_2.1-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.pq_2.3-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.videotelephony_1.0-impl \
-    t482l_vendor_mediacas_libclearkeycasplugin \
-    t482l_vendor_mediadrm_libdrmclearkeyplugin \
-    t482l_vendor_mediadrm_libmockdrmcryptoplugin \
     t482l_vendor_mediadrm_libwvdrmengine

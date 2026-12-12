@@ -565,7 +565,6 @@ PRODUCT_PACKAGES += \
     elink_vendor_am
 
 PRODUCT_PACKAGES += \
-    t482l_system_libstagefright_codecbase \
     t482l_system_libstagefright_wfd_mtk \
     t482l_system_vendor.mediatek.hardware.gpu_1.0 \
     t482l_system_vendor.mediatek.hardware.mms_1.0 \
@@ -580,7 +579,6 @@ PRODUCT_PACKAGES += \
     t482l_system_vendor.mediatek.hardware.pq_2.2 \
     t482l_system_vendor.mediatek.hardware.pq_2.3 \
     t482l_system_vendor.mediatek.hardware.videotelephony_1.0 \
-    t482l_system_egl_libGLES_android \
     t482l_vendor_ar0543_mipi_raw_IdxMgr \
     t482l_vendor_ar0543_mipi_raw_tuning \
     t482l_vendor_ar0842_mipi_raw_IdxMgr \

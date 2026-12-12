@@ -35,25 +35,6 @@ dex_import {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_system_libstagefright_codecbase",
-	stem: "libstagefright_codecbase",
-	owner: "acer",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/lib/libstagefright_codecbase.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/lib64/libstagefright_codecbase.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_system_libstagefright_wfd_mtk",
 	stem: "libstagefright_wfd_mtk",
 	owner: "acer",
@@ -304,26 +285,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/lib64/vendor.mediatek.hardware.videotelephony@1.0.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_system_egl_libGLES_android",
-	stem: "libGLES_android",
-	owner: "acer",
-	relative_install_path: "egl",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/lib/egl/libGLES_android.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/lib64/egl/libGLES_android.so"],
 		},
 	},
 	check_elf_files: false,
@@ -6872,48 +6833,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_audio.bluetooth.default",
-	stem: "audio.bluetooth.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/audio.bluetooth.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/audio.bluetooth.default.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_audio.primary.default",
-	stem: "audio.primary.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/audio.primary.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/audio.primary.default.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_audio.primary.mt6761",
 	stem: "audio.primary.mt6761",
 	owner: "acer",
@@ -6935,27 +6854,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_audio.r_submix.default",
-	stem: "audio.r_submix.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/audio.r_submix.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/audio.r_submix.default.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_audio.r_submix.mt6761",
 	stem: "audio.r_submix.mt6761",
 	owner: "acer",
@@ -6968,27 +6866,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/hw/audio.r_submix.mt6761.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_audio.usb.default",
-	stem: "audio.usb.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/audio.usb.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/audio.usb.default.so"],
 		},
 	},
 	check_elf_files: false,
@@ -7094,27 +6971,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/hw/gps.default.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_gralloc.default",
-	stem: "gralloc.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/gralloc.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/gralloc.default.so"],
 		},
 	},
 	check_elf_files: false,
@@ -7264,27 +7120,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_local_time.default",
-	stem: "local_time.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/local_time.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/local_time.default.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_memtrack.mt6761",
 	stem: "memtrack.mt6761",
 	owner: "acer",
@@ -7297,27 +7132,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/hw/memtrack.mt6761.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_power.default",
-	stem: "power.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/power.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/power.default.so"],
 		},
 	},
 	check_elf_files: false,
@@ -7586,90 +7400,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_vibrator.default",
-	stem: "vibrator.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/vibrator.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/vibrator.default.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_mediacas_libclearkeycasplugin",
-	stem: "libclearkeycasplugin",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "mediacas",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/mediacas/libclearkeycasplugin.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/mediacas/libclearkeycasplugin.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_mediadrm_libdrmclearkeyplugin",
-	stem: "libdrmclearkeyplugin",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "mediadrm",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_mediadrm_libmockdrmcryptoplugin",
-	stem: "libmockdrmcryptoplugin",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "mediadrm",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/mediadrm/libmockdrmcryptoplugin.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_mediadrm_libwvdrmengine",
 	stem: "libwvdrmengine",
 	owner: "acer",
@@ -7682,27 +7412,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/mediadrm/libwvdrmengine.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_soundfx_libdynproc",
-	stem: "libdynproc",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "soundfx",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/soundfx/libdynproc.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libdynproc.so"],
 		},
 	},
 	check_elf_files: false,

@@ -6426,28 +6426,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.graphics.allocator_2.0-impl",
-	stem: "android.hardware.graphics.allocator@2.0-impl",
-	owner: "acer",
-	overrides: ["android.hardware.graphics.allocator@2.0-impl"],
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.allocator@2.0-impl.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_android.hardware.graphics.composer_2.1-impl",
 	stem: "android.hardware.graphics.composer@2.1-impl",
 	owner: "acer",
@@ -6462,21 +6440,6 @@ cc_prebuilt_library_shared {
 			srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.composer@2.1-impl.so"],
 		},
 	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.graphics.mapper_2.0-impl-2.1",
-	stem: "android.hardware.graphics.mapper@2.0-impl-2.1",
-	owner: "acer",
-	overrides: ["android.hardware.graphics.mapper@2.0-impl-2.1"],
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so"],
 	check_elf_files: false,
 	strip: {
 		none: true,

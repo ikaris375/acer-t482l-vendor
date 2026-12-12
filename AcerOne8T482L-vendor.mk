@@ -934,9 +934,7 @@ PRODUCT_PACKAGES += \
     t482l_vendor_egl_libGLESv1_CM_mtk \
     t482l_vendor_egl_libGLESv2_mtk \
     t482l_vendor_egl_libMEOW_trace \
-    t482l_vendor_hw_android.hardware.graphics.allocator_2.0-impl \
     t482l_vendor_hw_android.hardware.graphics.composer_2.1-impl \
-    t482l_vendor_hw_android.hardware.graphics.mapper_2.0-impl-2.1 \
     t482l_vendor_hw_audio.primary.mt6761 \
     t482l_vendor_hw_audio.r_submix.mt6761 \
     t482l_vendor_hw_audio.usb.mt6761 \

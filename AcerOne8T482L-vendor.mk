@@ -959,18 +959,13 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_android.hardware.renderscript_1.0-impl \
     t482l_vendor_hw_android.hardware.thermal_1.0-impl \
     t482l_vendor_hw_android.hardware.vibrator_1.0-impl \
-    t482l_vendor_hw_audio.bluetooth.default \
-    t482l_vendor_hw_audio.primary.default \
     t482l_vendor_hw_audio.primary.mt6761 \
-    t482l_vendor_hw_audio.r_submix.default \
     t482l_vendor_hw_audio.r_submix.mt6761 \
-    t482l_vendor_hw_audio.usb.default \
     t482l_vendor_hw_audio.usb.mt6761 \
     t482l_vendor_hw_audio_policy.stub \
     t482l_vendor_hw_flp.default \
     t482l_vendor_hw_gatekeeper.default \
     t482l_vendor_hw_gps.default \
-    t482l_vendor_hw_gralloc.default \
     t482l_vendor_hw_gralloc.mt6761 \
     t482l_vendor_hw_hwcomposer.drm \
     t482l_vendor_hw_keystore.mt6761 \
@@ -978,7 +973,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_kmsetkey.mt6761 \
     t482l_vendor_hw_libSoftGatekeeper \
     t482l_vendor_hw_lights.mt6761 \
-    t482l_vendor_hw_local_time.default \
     t482l_vendor_hw_memtrack.mt6761 \
     t482l_vendor_hw_power.mt6761 \
     t482l_vendor_hw_sensors.mt6761 \

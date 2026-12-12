@@ -980,7 +980,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_lights.mt6761 \
     t482l_vendor_hw_local_time.default \
     t482l_vendor_hw_memtrack.mt6761 \
-    t482l_vendor_hw_power.default \
     t482l_vendor_hw_power.mt6761 \
     t482l_vendor_hw_sensors.mt6761 \
     t482l_vendor_hw_sound_trigger.primary.mt6761 \
@@ -994,7 +993,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_vendor.mediatek.hardware.power_2.1-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.pq_2.3-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.videotelephony_1.0-impl \
-    t482l_vendor_hw_vibrator.default \
     t482l_vendor_mediacas_libclearkeycasplugin \
     t482l_vendor_mediadrm_libdrmclearkeyplugin \
     t482l_vendor_mediadrm_libmockdrmcryptoplugin \

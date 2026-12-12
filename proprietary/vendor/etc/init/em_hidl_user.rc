@@ -1,5 +1,5 @@
 service emhidl_user /vendor/bin/em_hidl
-    interface vendor.mediatek.hardware.engineermode@1.2::IEmd EmHidlServer
+#     interface vendor.mediatek.hardware.engineermode@1.2::IEmd EmHidlServer
     class hal
     oneshot
     disabled

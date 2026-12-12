@@ -990,5 +990,4 @@ PRODUCT_PACKAGES += \
     t482l_vendor_mediacas_libclearkeycasplugin \
     t482l_vendor_mediadrm_libdrmclearkeyplugin \
     t482l_vendor_mediadrm_libmockdrmcryptoplugin \
-    t482l_vendor_mediadrm_libwvdrmengine \
-    t482l_vendor_soundfx_libdynproc
+    t482l_vendor_mediadrm_libwvdrmengine

@@ -634,7 +634,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_lib_speech_enh \
     t482l_vendor_libacdk \
     t482l_vendor_libaedv \
-    t482l_vendor_libalsautils \
     t482l_vendor_libaudio_param_parser-vnd \
     t482l_vendor_libaudiocompensationfilter_vendor \
     t482l_vendor_libaudiocompensationfilterc \
@@ -727,9 +726,7 @@ PRODUCT_PACKAGES += \
     t482l_vendor_libh264dec_se.ca7 \
     t482l_vendor_libh264enc_sa.ca7 \
     t482l_vendor_libhevce_sb.ca7.android \
-    t482l_vendor_libhwc2onfbadapter \
     t482l_vendor_libhwm \
-    t482l_vendor_libhwminijail \
     t482l_vendor_libhydra \
     t482l_vendor_libifcutils_mtk \
     t482l_vendor_libimageio \
@@ -741,10 +738,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_libipsec_ims_shr \
     t482l_vendor_libjpeg-alpha-oal_vendor \
     t482l_vendor_libjpeg-alpha_vendor \
-    t482l_vendor_libkeymaster4 \
-    t482l_vendor_libkeymaster4support \
-    t482l_vendor_libkeystore-engine-wifi-hidl \
-    t482l_vendor_libkeystore-wifi-hidl \
     t482l_vendor_libkmsetkey \
     t482l_vendor_libksensor \
     t482l_vendor_libladder \
@@ -850,13 +843,11 @@ PRODUCT_PACKAGES += \
     t482l_vendor_librgbwlightsensor \
     t482l_vendor_librilfusion \
     t482l_vendor_libsensor_custom \
-    t482l_vendor_libsensorndkbridge \
     t482l_vendor_libsimaka \
     t482l_vendor_libspeech_enh_lib \
     t482l_vendor_libspeechparser_vendor \
     t482l_vendor_libsrv_um \
     t482l_vendor_libssl-ss \
-    t482l_vendor_libstagefright_softomx_plugin \
     t482l_vendor_libstagefrighthw \
     t482l_vendor_libstereoinfoaccessor_vsdof \
     t482l_vendor_libstorage_otp \
@@ -864,7 +855,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_libsysenv \
     t482l_vendor_libthermalalgo \
     t482l_vendor_libthha \
-    t482l_vendor_libtinyxml \
     t482l_vendor_libtqvalidate \
     t482l_vendor_libudf \
     t482l_vendor_libufwriter \
@@ -880,13 +870,10 @@ PRODUCT_PACKAGES += \
     t482l_vendor_libvolte_xdmc_shr \
     t482l_vendor_libvp8dec_sa.ca7 \
     t482l_vendor_libvp9dec_sa.ca7 \
-    t482l_vendor_libvpx \
     t482l_vendor_libvt_custom \
     t482l_vendor_libwapi \
-    t482l_vendor_libwifi-hal \
     t482l_vendor_libwifitest \
     t482l_vendor_libwo \
-    t482l_vendor_libwpa_client \
     t482l_vendor_libwpfa \
     t482l_vendor_libwvhidl \
     t482l_vendor_ov2680_mipi_raw_IdxMgr \
@@ -947,20 +934,12 @@ PRODUCT_PACKAGES += \
     t482l_vendor_egl_libGLESv1_CM_mtk \
     t482l_vendor_egl_libGLESv2_mtk \
     t482l_vendor_egl_libMEOW_trace \
-    t482l_vendor_hw_android.hardware.audio.effect_5.0-impl \
-    t482l_vendor_hw_android.hardware.drm_1.0-impl \
-    t482l_vendor_hw_android.hardware.gatekeeper_1.0-impl \
     t482l_vendor_hw_android.hardware.graphics.allocator_2.0-impl \
     t482l_vendor_hw_android.hardware.graphics.composer_2.1-impl \
     t482l_vendor_hw_android.hardware.graphics.mapper_2.0-impl-2.1 \
-    t482l_vendor_hw_android.hardware.memtrack_1.0-impl \
-    t482l_vendor_hw_android.hardware.renderscript_1.0-impl \
-    t482l_vendor_hw_android.hardware.thermal_1.0-impl \
-    t482l_vendor_hw_android.hardware.vibrator_1.0-impl \
     t482l_vendor_hw_audio.primary.mt6761 \
     t482l_vendor_hw_audio.r_submix.mt6761 \
     t482l_vendor_hw_audio.usb.mt6761 \
-    t482l_vendor_hw_audio_policy.stub \
     t482l_vendor_hw_flp.default \
     t482l_vendor_hw_gatekeeper.default \
     t482l_vendor_hw_gps.default \

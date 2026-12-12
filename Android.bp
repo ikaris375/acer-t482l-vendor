@@ -1303,26 +1303,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_libalsautils",
-	stem: "libalsautils",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/libalsautils.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/libalsautils.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_libaudio_param_parser-vnd",
 	stem: "libaudio_param_parser-vnd",
 	owner: "acer",
@@ -2953,26 +2933,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_libhwc2onfbadapter",
-	stem: "libhwc2onfbadapter",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/libhwc2onfbadapter.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/libhwc2onfbadapter.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_libhwm",
 	stem: "libhwm",
 	owner: "acer",
@@ -2986,19 +2946,6 @@ cc_prebuilt_library_shared {
 			srcs: ["proprietary/vendor/lib64/libhwm.so"],
 		},
 	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libhwminijail",
-	stem: "libhwminijail",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libhwminijail.so"],
 	check_elf_files: false,
 	strip: {
 		none: true,
@@ -3210,65 +3157,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/libjpeg-alpha_vendor.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libkeymaster4",
-	stem: "libkeymaster4",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libkeymaster4.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libkeymaster4support",
-	stem: "libkeymaster4support",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libkeymaster4support.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libkeystore-engine-wifi-hidl",
-	stem: "libkeystore-engine-wifi-hidl",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libkeystore-engine-wifi-hidl.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libkeystore-wifi-hidl",
-	stem: "libkeystore-wifi-hidl",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/libkeystore-wifi-hidl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/libkeystore-wifi-hidl.so"],
 		},
 	},
 	check_elf_files: false,
@@ -4979,26 +4867,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_libsensorndkbridge",
-	stem: "libsensorndkbridge",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/libsensorndkbridge.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/libsensorndkbridge.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_libsimaka",
 	stem: "libsimaka",
 	owner: "acer",
@@ -5092,19 +4960,6 @@ cc_prebuilt_library_shared {
 			srcs: ["proprietary/vendor/lib64/libssl-ss.so"],
 		},
 	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libstagefright_softomx_plugin",
-	stem: "libstagefright_softomx_plugin",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "32",
-	srcs: ["proprietary/vendor/lib/libstagefright_softomx_plugin.so"],
 	check_elf_files: false,
 	strip: {
 		none: true,
@@ -5222,26 +5077,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/libthha.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libtinyxml",
-	stem: "libtinyxml",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/libtinyxml.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/libtinyxml.so"],
 		},
 	},
 	check_elf_files: false,
@@ -5509,19 +5344,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_libvpx",
-	stem: "libvpx",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "32",
-	srcs: ["proprietary/vendor/lib/libvpx.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_libvt_custom",
 	stem: "libvt_custom",
 	owner: "acer",
@@ -5555,19 +5377,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_libwifi-hal",
-	stem: "libwifi-hal",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libwifi-hal.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_libwifitest",
 	stem: "libwifitest",
 	owner: "acer",
@@ -5592,26 +5401,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/libwo.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libwpa_client",
-	stem: "libwpa_client",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/libwpa_client.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/libwpa_client.so"],
 		},
 	},
 	check_elf_files: false,
@@ -6637,65 +6426,10 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.audio.effect_5.0-impl",
-	stem: "android.hardware.audio.effect@5.0-impl",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/android.hardware.audio.effect@5.0-impl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/android.hardware.audio.effect@5.0-impl.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.drm_1.0-impl",
-	stem: "android.hardware.drm@1.0-impl",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "32",
-	srcs: ["proprietary/vendor/lib/hw/android.hardware.drm@1.0-impl.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.gatekeeper_1.0-impl",
-	stem: "android.hardware.gatekeeper@1.0-impl",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/android.hardware.gatekeeper@1.0-impl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_android.hardware.graphics.allocator_2.0-impl",
 	stem: "android.hardware.graphics.allocator@2.0-impl",
 	owner: "acer",
+	overrides: ["android.hardware.graphics.allocator@2.0-impl"],
 	soc_specific: true,
 	relative_install_path: "hw",
 	compile_multilib: "both",
@@ -6738,94 +6472,11 @@ cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_android.hardware.graphics.mapper_2.0-impl-2.1",
 	stem: "android.hardware.graphics.mapper@2.0-impl-2.1",
 	owner: "acer",
+	overrides: ["android.hardware.graphics.mapper@2.0-impl-2.1"],
 	soc_specific: true,
 	relative_install_path: "hw",
 	compile_multilib: "64",
 	srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.memtrack_1.0-impl",
-	stem: "android.hardware.memtrack@1.0-impl",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/android.hardware.memtrack@1.0-impl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/android.hardware.memtrack@1.0-impl.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.renderscript_1.0-impl",
-	stem: "android.hardware.renderscript@1.0-impl",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/android.hardware.renderscript@1.0-impl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.thermal_1.0-impl",
-	stem: "android.hardware.thermal@1.0-impl",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/android.hardware.thermal@1.0-impl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/android.hardware.thermal@1.0-impl.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_android.hardware.vibrator_1.0-impl",
-	stem: "android.hardware.vibrator@1.0-impl",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/android.hardware.vibrator@1.0-impl.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/android.hardware.vibrator@1.0-impl.so"],
-		},
-	},
 	check_elf_files: false,
 	strip: {
 		none: true,
@@ -6887,27 +6538,6 @@ cc_prebuilt_library_shared {
 		},
 		lib64: {
 			srcs: ["proprietary/vendor/lib64/hw/audio.usb.mt6761.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_audio_policy.stub",
-	stem: "audio_policy.stub",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/audio_policy.stub.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/audio_policy.stub.so"],
 		},
 	},
 	check_elf_files: false,

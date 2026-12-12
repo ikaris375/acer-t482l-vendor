@@ -34,3 +34,7679 @@ dex_import {
 	soc_specific: true,
 }
 
+cc_prebuilt_library_shared {
+	name: "t482l_system_libstagefright_codecbase",
+	stem: "libstagefright_codecbase",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/libstagefright_codecbase.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/libstagefright_codecbase.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_libstagefright_wfd_mtk",
+	stem: "libstagefright_wfd_mtk",
+	owner: "acer",
+	compile_multilib: "32",
+	srcs: ["proprietary/lib/libstagefright_wfd_mtk.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.gpu_1.0",
+	stem: "vendor.mediatek.hardware.gpu@1.0",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.gpu@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.gpu@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.mms_1.0",
+	stem: "vendor.mediatek.hardware.mms@1.0",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.mms@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.mms@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.mms_1.1",
+	stem: "vendor.mediatek.hardware.mms@1.1",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.mms@1.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.mms@1.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.mms_1.2",
+	stem: "vendor.mediatek.hardware.mms@1.2",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.mms@1.2.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.mms@1.2.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.mms_1.3",
+	stem: "vendor.mediatek.hardware.mms@1.3",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.mms@1.3.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.mms@1.3.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.mtkpower_1.0",
+	stem: "vendor.mediatek.hardware.mtkpower@1.0",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.mtkpower@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.mtkpower@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.mtkradioex_1.0",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.0",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.mtkradioex@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.mtkradioex@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.nwk_opt_1.0",
+	stem: "vendor.mediatek.hardware.nwk_opt@1.0",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.nwk_opt@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.nwk_opt@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.pq_2.0",
+	stem: "vendor.mediatek.hardware.pq@2.0",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.pq@2.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.pq@2.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.pq_2.1",
+	stem: "vendor.mediatek.hardware.pq@2.1",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.pq@2.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.pq@2.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.pq_2.2",
+	stem: "vendor.mediatek.hardware.pq@2.2",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.pq@2.2.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.pq@2.2.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.pq_2.3",
+	stem: "vendor.mediatek.hardware.pq@2.3",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.pq@2.3.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.pq@2.3.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_vendor.mediatek.hardware.videotelephony_1.0",
+	stem: "vendor.mediatek.hardware.videotelephony@1.0",
+	owner: "acer",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/vendor.mediatek.hardware.videotelephony@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/vendor.mediatek.hardware.videotelephony@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_system_egl_libGLES_android",
+	stem: "libGLES_android",
+	owner: "acer",
+	relative_install_path: "egl",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/lib/egl/libGLES_android.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/lib64/egl/libGLES_android.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ar0543_mipi_raw_IdxMgr",
+	stem: "ar0543_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ar0543_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ar0543_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ar0543_mipi_raw_tuning",
+	stem: "ar0543_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ar0543_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ar0543_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ar0842_mipi_raw_IdxMgr",
+	stem: "ar0842_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ar0842_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ar0842_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ar0842_mipi_raw_tuning",
+	stem: "ar0842_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ar0842_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ar0842_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc2365_mipi_raw_IdxMgr",
+	stem: "gc2365_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc2365_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc2365_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc2365_mipi_raw_tuning",
+	stem: "gc2365_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc2365_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc2365_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc2385_mipi_raw_IdxMgr",
+	stem: "gc2385_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc2385_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc2385_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc2385_mipi_raw_tuning",
+	stem: "gc2385_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc2385_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc2385_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc5025_mipi_raw_IdxMgr",
+	stem: "gc5025_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc5025_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc5025_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc5025_mipi_raw_tuning",
+	stem: "gc5025_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc5025_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc5025_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc8034_mipi_raw_IdxMgr",
+	stem: "gc8034_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc8034_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc8034_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_gc8034_mipi_raw_tuning",
+	stem: "gc8034_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/gc8034_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/gc8034_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_imx214_mipi_raw_IdxMgr",
+	stem: "imx214_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/imx214_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/imx214_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_imx214_mipi_raw_tuning",
+	stem: "imx214_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/imx214_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/imx214_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lbs_hidl_service-impl",
+	stem: "lbs_hidl_service-impl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/lbs_hidl_service-impl.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.ae",
+	stem: "lib3a.ae",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.ae.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.ae.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.ae.core",
+	stem: "lib3a.ae.core",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.ae.core.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.ae.core.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.af",
+	stem: "lib3a.af",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.af.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.af.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.af.core",
+	stem: "lib3a.af.core",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.af.core.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.af.core.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.awb",
+	stem: "lib3a.awb",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.awb.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.awb.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.awb.core",
+	stem: "lib3a.awb.core",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.awb.core.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.awb.core.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.flash",
+	stem: "lib3a.flash",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.flash.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.flash.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib3a.log",
+	stem: "lib3a.log",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib3a.log.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib3a.log.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libBnMtkCodec",
+	stem: "libBnMtkCodec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libBnMtkCodec.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libBnMtkCodec.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libDR",
+	stem: "libDR",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libDR.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libHEVCdec_sa.ca7.android",
+	stem: "libHEVCdec_sa.ca7.android",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libHEVCdec_sa.ca7.android.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libIMGegl",
+	stem: "libIMGegl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libIMGegl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libIMGegl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libJpgDecPipe",
+	stem: "libJpgDecPipe",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libJpgDecPipe.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libJpgEncPipe",
+	stem: "libJpgEncPipe",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libJpgEncPipe.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libJpgEncPipe.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxAdpcmDec",
+	stem: "libMtkOmxAdpcmDec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libMtkOmxAdpcmDec.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxAlacDec",
+	stem: "libMtkOmxAlacDec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libMtkOmxAlacDec.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxApeDec",
+	stem: "libMtkOmxApeDec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libMtkOmxApeDec.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxCore",
+	stem: "libMtkOmxCore",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libMtkOmxCore.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libMtkOmxCore.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxGsmDec",
+	stem: "libMtkOmxGsmDec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libMtkOmxGsmDec.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxMp3Dec",
+	stem: "libMtkOmxMp3Dec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libMtkOmxMp3Dec.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxVdecEx",
+	stem: "libMtkOmxVdecEx",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libMtkOmxVdecEx.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkOmxVenc",
+	stem: "libMtkOmxVenc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libMtkOmxVenc.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libMtkSpeechEnh",
+	stem: "libMtkSpeechEnh",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libMtkSpeechEnh.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libMtkSpeechEnh.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libOpenCL",
+	stem: "libOpenCL",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libOpenCL.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libOpenCL.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libPVROCL",
+	stem: "libPVROCL",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libPVROCL.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libPVROCL.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libPVRScopeServices",
+	stem: "libPVRScopeServices",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libPVRScopeServices.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libPVRScopeServices.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX230PdafLibrary",
+	stem: "libSonyIMX230PdafLibrary",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX230PdafLibrary.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX230PdafLibrary.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX230PdafLibraryWrapper",
+	stem: "libSonyIMX230PdafLibraryWrapper",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX230PdafLibraryWrapper.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX230PdafLibraryWrapper.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX338PdafLibrary",
+	stem: "libSonyIMX338PdafLibrary",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX338PdafLibrary.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX338PdafLibrary.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX338PdafLibraryWrapper",
+	stem: "libSonyIMX338PdafLibraryWrapper",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX338PdafLibraryWrapper.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX338PdafLibraryWrapper.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX386PdafLibrary",
+	stem: "libSonyIMX386PdafLibrary",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX386PdafLibrary.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX386PdafLibrary.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX386PdafLibraryWrapper",
+	stem: "libSonyIMX386PdafLibraryWrapper",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX386PdafLibraryWrapper.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX386PdafLibraryWrapper.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX519PdafLibrary",
+	stem: "libSonyIMX519PdafLibrary",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX519PdafLibrary.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX519PdafLibrary.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSonyIMX519PdafLibraryWrapper",
+	stem: "libSonyIMX519PdafLibraryWrapper",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libSonyIMX519PdafLibraryWrapper.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libSonyIMX519PdafLibraryWrapper.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libSwJpgCodec",
+	stem: "libSwJpgCodec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libSwJpgCodec.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libTEECommon",
+	stem: "libTEECommon",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libTEECommon.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libTEECommon.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib_iir",
+	stem: "lib_iir",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib_iir.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib_iir.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_lib_speech_enh",
+	stem: "lib_speech_enh",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/lib_speech_enh.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/lib_speech_enh.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libacdk",
+	stem: "libacdk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libacdk.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaedv",
+	stem: "libaedv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaedv.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaedv.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libalsautils",
+	stem: "libalsautils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libalsautils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libalsautils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudio_param_parser-vnd",
+	stem: "libaudio_param_parser-vnd",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudio_param_parser-vnd.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudio_param_parser-vnd.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiocompensationfilter_vendor",
+	stem: "libaudiocompensationfilter_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiocompensationfilter_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiocompensationfilter_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiocompensationfilterc",
+	stem: "libaudiocompensationfilterc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiocompensationfilterc.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiocompensationfilterc.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiocomponentengine_vendor",
+	stem: "libaudiocomponentengine_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiocomponentengine_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiocomponentengine_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiocomponentenginec",
+	stem: "libaudiocomponentenginec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiocomponentenginec.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiocomponentenginec.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiocustparam_vendor",
+	stem: "libaudiocustparam_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiocustparam_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiocustparam_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiodcrflt_vendor",
+	stem: "libaudiodcrflt_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiodcrflt_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiodcrflt_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiofmtconv",
+	stem: "libaudiofmtconv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiofmtconv.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiofmtconv.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudioloudc",
+	stem: "libaudioloudc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudioloudc.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudioloudc.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudioprimarydevicehalifclient",
+	stem: "libaudioprimarydevicehalifclient",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudioprimarydevicehalifclient.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudioprimarydevicehalifclient.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaudiotoolkit_vendor",
+	stem: "libaudiotoolkit_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaudiotoolkit_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaudiotoolkit_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libaurisysdemo",
+	stem: "libaurisysdemo",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libaurisysdemo.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libaurisysdemo.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbessound_hd_mtk_vendor",
+	stem: "libbessound_hd_mtk_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbessound_hd_mtk_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbessound_hd_mtk_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libblisrc32_vendor",
+	stem: "libblisrc32_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libblisrc32_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libblisrc32_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbluetooth_audio_session_mediatek",
+	stem: "libbluetooth_audio_session_mediatek",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbluetooth_audio_session_mediatek.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbluetooth_audio_session_mediatek.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbluetooth_hw_test",
+	stem: "libbluetooth_hw_test",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbluetooth_hw_test.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbluetooth_hw_test.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbluetooth_mtk",
+	stem: "libbluetooth_mtk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbluetooth_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbluetooth_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbluetooth_mtk_pure",
+	stem: "libbluetooth_mtk_pure",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbluetooth_mtk_pure.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbluetooth_mtk_pure.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbluetooth_relayer",
+	stem: "libbluetooth_relayer",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbluetooth_relayer.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbluetooth_relayer.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbluetoothem_mtk",
+	stem: "libbluetoothem_mtk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbluetoothem_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbluetoothem_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbt-vendor",
+	stem: "libbt-vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbt-vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbt-vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libbwc",
+	stem: "libbwc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libbwc.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libbwc.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.feature_utils",
+	stem: "libcam.feature_utils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcam.feature_utils.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.hal3a.cctsvr",
+	stem: "libcam.hal3a.cctsvr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.hal3a.cctsvr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.hal3a.cctsvr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.hal3a.log",
+	stem: "libcam.hal3a.log",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.hal3a.log.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.hal3a.log.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.hal3a.v3",
+	stem: "libcam.hal3a.v3",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.hal3a.v3.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.hal3a.v3.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.hal3a.v3.dng",
+	stem: "libcam.hal3a.v3.dng",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcam.hal3a.v3.dng.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.hal3a.v3.lsctbl",
+	stem: "libcam.hal3a.v3.lsctbl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.hal3a.v3.lsctbl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.hal3a.v3.lsctbl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.hal3a.v3.nvram",
+	stem: "libcam.hal3a.v3.nvram",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.hal3a.v3.nvram.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.hal3a.v3.nvram.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.halisp",
+	stem: "libcam.halisp",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcam.halisp.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.halsensor",
+	stem: "libcam.halsensor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.halsensor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.halsensor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.iopipe",
+	stem: "libcam.iopipe",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.iopipe.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.iopipe.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.pdtblgen",
+	stem: "libcam.pdtblgen",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.pdtblgen.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.pdtblgen.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.utils.sensorprovider",
+	stem: "libcam.utils.sensorprovider",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam.utils.sensorprovider.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam.utils.sensorprovider.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam.vhdr",
+	stem: "libcam.vhdr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcam.vhdr.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcam3a_imem",
+	stem: "libcam3a_imem",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcam3a_imem.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcam3a_imem.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo",
+	stem: "libcamalgo",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamalgo.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamalgo.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.3dnr",
+	stem: "libcamalgo.3dnr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.3dnr.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.asd",
+	stem: "libcamalgo.asd",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.asd.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.dngop",
+	stem: "libcamalgo.dngop",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.dngop.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.eis",
+	stem: "libcamalgo.eis",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.eis.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.fdft",
+	stem: "libcamalgo.fdft",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamalgo.fdft.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamalgo.fdft.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.flicker",
+	stem: "libcamalgo.flicker",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamalgo.flicker.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamalgo.flicker.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.fsc",
+	stem: "libcamalgo.fsc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.fsc.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.gyro",
+	stem: "libcamalgo.gyro",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.gyro.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.ispfeature",
+	stem: "libcamalgo.ispfeature",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamalgo.ispfeature.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamalgo.ispfeature.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.lmv",
+	stem: "libcamalgo.lmv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.lmv.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.lsc",
+	stem: "libcamalgo.lsc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamalgo.lsc.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamalgo.lsc.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.nr",
+	stem: "libcamalgo.nr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamalgo.nr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamalgo.nr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.utility",
+	stem: "libcamalgo.utility",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamalgo.utility.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamalgo.utility.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamalgo.warp",
+	stem: "libcamalgo.warp",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcamalgo.warp.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamdrv",
+	stem: "libcamdrv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamdrv.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamdrv.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcamdrv_tuning_mgr",
+	stem: "libcamdrv_tuning_mgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcamdrv_tuning_mgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcamdrv_tuning_mgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcameracustom",
+	stem: "libcameracustom",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcameracustom.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcameracustom.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcameracustom.plugin",
+	stem: "libcameracustom.plugin",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libcameracustom.plugin.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcares_naptr",
+	stem: "libcares_naptr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcares_naptr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcares_naptr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcarrierconfig",
+	stem: "libcarrierconfig",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcarrierconfig.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcarrierconfig.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libccci_util",
+	stem: "libccci_util",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libccci_util.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libccci_util.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcharon-ss",
+	stem: "libcharon-ss",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcharon-ss.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcharon-ss.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcrypto-ss",
+	stem: "libcrypto-ss",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcrypto-ss.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcrypto-ss.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcurl-ss",
+	stem: "libcurl-ss",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcurl-ss.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcurl-ss.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcurl_xcap_md",
+	stem: "libcurl_xcap_md",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcurl_xcap_md.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcurl_xcap_md.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcustom_nvram",
+	stem: "libcustom_nvram",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcustom_nvram.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcustom_nvram.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libcvsd_mtk",
+	stem: "libcvsd_mtk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libcvsd_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libcvsd_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libdirect-coredump",
+	stem: "libdirect-coredump",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libdirect-coredump.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libdirect-coredump.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libdpframework",
+	stem: "libdpframework",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libdpframework.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libdpframework.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libeffecthal.base",
+	stem: "libeffecthal.base",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libeffecthal.base.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libem_camera_jni",
+	stem: "libem_camera_jni",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libem_camera_jni.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libem_sensor_jni",
+	stem: "libem_sensor_jni",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libem_sensor_jni.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfeature.face",
+	stem: "libfeature.face",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libfeature.face.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfeature.stereo.provider",
+	stem: "libfeature.stereo.provider",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libfeature.stereo.provider.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libfeature.stereo.provider.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfeature_3dnr",
+	stem: "libfeature_3dnr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libfeature_3dnr.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfeature_fsc",
+	stem: "libfeature_fsc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libfeature_fsc.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfeature_lmv",
+	stem: "libfeature_lmv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libfeature_lmv.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfeature_rss",
+	stem: "libfeature_rss",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libfeature_rss.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfeatureiodrv_mem",
+	stem: "libfeatureiodrv_mem",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libfeatureiodrv_mem.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libfeatureiodrv_mem.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfft_vendor",
+	stem: "libfft_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libfft_vendor.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfgauge_gm30",
+	stem: "libfgauge_gm30",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libfgauge_gm30.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libfile_op",
+	stem: "libfile_op",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libfile_op.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libfile_op.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libforkexecwrap",
+	stem: "libforkexecwrap",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libforkexecwrap.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libged",
+	stem: "libged",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libged.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libged.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libgeofence",
+	stem: "libgeofence",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libgeofence.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libglslcompiler",
+	stem: "libglslcompiler",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libglslcompiler.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libglslcompiler.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libgpu_aux",
+	stem: "libgpu_aux",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libgpu_aux.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libgpu_aux.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libgpud",
+	stem: "libgpud",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libgpud.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libgpud.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libgralloc_extra",
+	stem: "libgralloc_extra",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libgralloc_extra.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libgralloc_extra.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libh264dec_customize",
+	stem: "libh264dec_customize",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libh264dec_customize.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libh264dec_sa.ca7",
+	stem: "libh264dec_sa.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libh264dec_sa.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libh264dec_sd.ca7",
+	stem: "libh264dec_sd.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libh264dec_sd.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libh264dec_se.ca7",
+	stem: "libh264dec_se.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libh264dec_se.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libh264enc_sa.ca7",
+	stem: "libh264enc_sa.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libh264enc_sa.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libhevce_sb.ca7.android",
+	stem: "libhevce_sb.ca7.android",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libhevce_sb.ca7.android.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libhevce_sb.ca7.android.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libhwc2onfbadapter",
+	stem: "libhwc2onfbadapter",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libhwc2onfbadapter.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libhwc2onfbadapter.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libhwm",
+	stem: "libhwm",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libhwm.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libhwm.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libhwminijail",
+	stem: "libhwminijail",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libhwminijail.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libhydra",
+	stem: "libhydra",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libhydra.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libhydra.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libifcutils_mtk",
+	stem: "libifcutils_mtk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libifcutils_mtk.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libimageio",
+	stem: "libimageio",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libimageio.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libimageio.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libimageio_plat_drv",
+	stem: "libimageio_plat_drv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libimageio_plat_drv.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libimageio_plat_drv.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libimageio_plat_pipe",
+	stem: "libimageio_plat_pipe",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libimageio_plat_pipe.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libimageio_plat_pipe.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libimsg_log",
+	stem: "libimsg_log",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libimsg_log.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libimsg_log.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libion_mtk",
+	stem: "libion_mtk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libion_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libion_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libion_ulit",
+	stem: "libion_ulit",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libion_ulit.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libion_ulit.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libipsec_ims_shr",
+	stem: "libipsec_ims_shr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libipsec_ims_shr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libipsec_ims_shr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libjpeg-alpha-oal_vendor",
+	stem: "libjpeg-alpha-oal_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libjpeg-alpha-oal_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libjpeg-alpha-oal_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libjpeg-alpha_vendor",
+	stem: "libjpeg-alpha_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libjpeg-alpha_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libjpeg-alpha_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libkeymaster4",
+	stem: "libkeymaster4",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libkeymaster4.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libkeymaster4support",
+	stem: "libkeymaster4support",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libkeymaster4support.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libkeystore-engine-wifi-hidl",
+	stem: "libkeystore-engine-wifi-hidl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libkeystore-engine-wifi-hidl.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libkeystore-wifi-hidl",
+	stem: "libkeystore-wifi-hidl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libkeystore-wifi-hidl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libkeystore-wifi-hidl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libkmsetkey",
+	stem: "libkmsetkey",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libkmsetkey.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libksensor",
+	stem: "libksensor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libksensor.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libladder",
+	stem: "libladder",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libladder.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libladder.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_liblpcnr",
+	stem: "liblpcnr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/liblpcnr.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmemsic",
+	stem: "libmemsic",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmemsic.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmemtrack_GL",
+	stem: "libmemtrack_GL",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmemtrack_GL.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmemtrack_GL.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmfllcore",
+	stem: "libmfllcore",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmfllcore.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmhalImageCodec",
+	stem: "libmhalImageCodec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libmhalImageCodec.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libminiui",
+	stem: "libminiui",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libminiui.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libminiui.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmmprofile",
+	stem: "libmmprofile",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmmprofile.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmmprofile.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmnetlink_v104",
+	stem: "libmnetlink_v104",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmnetlink_v104.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmnetlink_v104.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmnl",
+	stem: "libmnl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libmnl.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmp4enc_sa.ca7",
+	stem: "libmp4enc_sa.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libmp4enc_sa.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmp4enc_xa.ca7",
+	stem: "libmp4enc_xa.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libmp4enc_xa.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmpvr",
+	stem: "libmpvr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmpvr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmpvr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmsbc_mtk",
+	stem: "libmsbc_mtk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmsbc_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmsbc_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtcloader",
+	stem: "libmtcloader",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtcloader.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtcloader.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtee",
+	stem: "libmtee",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtee.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtee.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtk-ril",
+	stem: "libmtk-ril",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtk-ril.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtk_drvb",
+	stem: "libmtk_drvb",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtk_drvb.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtk_drvb.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkares",
+	stem: "libmtkares",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkares.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkares.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam.eventcallback",
+	stem: "libmtkcam.eventcallback",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam.eventcallback.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam.eventcallback.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam.featurepipe.capture",
+	stem: "libmtkcam.featurepipe.capture",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam.featurepipe.capture.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam.featurepipe.streaming",
+	stem: "libmtkcam.featurepipe.streaming",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam.featurepipe.streaming.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam.featurepipe.vsdof_util",
+	stem: "libmtkcam.featurepipe.vsdof_util",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam.featurepipe.vsdof_util.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam.logicalmodule",
+	stem: "libmtkcam.logicalmodule",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam.logicalmodule.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam.logicalmodule.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_3rdparty",
+	stem: "libmtkcam_3rdparty",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_3rdparty.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_3rdparty.core",
+	stem: "libmtkcam_3rdparty.core",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_3rdparty.core.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_3rdparty.customer",
+	stem: "libmtkcam_3rdparty.customer",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_3rdparty.customer.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_3rdparty.mtk",
+	stem: "libmtkcam_3rdparty.mtk",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_3rdparty.mtk.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_calibration_convertor",
+	stem: "libmtkcam_calibration_convertor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_calibration_convertor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_calibration_convertor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_calibration_provider",
+	stem: "libmtkcam_calibration_provider",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_calibration_provider.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_calibration_provider.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_debugutils",
+	stem: "libmtkcam_debugutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_debugutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_debugutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_device3",
+	stem: "libmtkcam_device3",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_device3.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_device3_app",
+	stem: "libmtkcam_device3_app",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_device3_app.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_exif",
+	stem: "libmtkcam_exif",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_exif.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_fdvt",
+	stem: "libmtkcam_fdvt",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_fdvt.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_featurepolicy",
+	stem: "libmtkcam_featurepolicy",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_featurepolicy.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_fwkutils",
+	stem: "libmtkcam_fwkutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_fwkutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_fwkutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_grallocutils",
+	stem: "libmtkcam_grallocutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_grallocutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_grallocutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_hwnode",
+	stem: "libmtkcam_hwnode",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_hwnode.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_hwutils",
+	stem: "libmtkcam_hwutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_hwutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_hwutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_imem",
+	stem: "libmtkcam_imem",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_imem.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_imgbuf",
+	stem: "libmtkcam_imgbuf",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_imgbuf.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_imgbuf.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_metadata",
+	stem: "libmtkcam_metadata",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_metadata.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_metadata.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_metastore",
+	stem: "libmtkcam_metastore",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_metastore.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_metastore.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_modulefactory_aaa",
+	stem: "libmtkcam_modulefactory_aaa",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_modulefactory_aaa.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_modulefactory_custom",
+	stem: "libmtkcam_modulefactory_custom",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_modulefactory_custom.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_modulefactory_drv",
+	stem: "libmtkcam_modulefactory_drv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_modulefactory_drv.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_modulefactory_feature",
+	stem: "libmtkcam_modulefactory_feature",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_modulefactory_feature.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_modulefactory_utils",
+	stem: "libmtkcam_modulefactory_utils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_modulefactory_utils.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_modulehelper",
+	stem: "libmtkcam_modulehelper",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_modulehelper.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_modulehelper.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipeline",
+	stem: "libmtkcam_pipeline",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipeline.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipeline_fbm",
+	stem: "libmtkcam_pipeline_fbm",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipeline_fbm.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinemodel",
+	stem: "libmtkcam_pipelinemodel",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinemodel.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinemodel_adapter",
+	stem: "libmtkcam_pipelinemodel_adapter",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinemodel_adapter.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinemodel_capture",
+	stem: "libmtkcam_pipelinemodel_capture",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinemodel_capture.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinemodel_session",
+	stem: "libmtkcam_pipelinemodel_session",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinemodel_session.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinemodel_utils",
+	stem: "libmtkcam_pipelinemodel_utils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinemodel_utils.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinemodel_zsl",
+	stem: "libmtkcam_pipelinemodel_zsl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinemodel_zsl.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinepolicy",
+	stem: "libmtkcam_pipelinepolicy",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinepolicy.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinepolicy-security",
+	stem: "libmtkcam_pipelinepolicy-security",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinepolicy-security.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinepolicy-smvr",
+	stem: "libmtkcam_pipelinepolicy-smvr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinepolicy-smvr.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_pipelinepolicy_factory",
+	stem: "libmtkcam_pipelinepolicy_factory",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_pipelinepolicy_factory.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_prerelease",
+	stem: "libmtkcam_prerelease",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_prerelease.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_rsc",
+	stem: "libmtkcam_rsc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_rsc.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_stdutils",
+	stem: "libmtkcam_stdutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_stdutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_stdutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_streamutils",
+	stem: "libmtkcam_streamutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_streamutils.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_synchelper",
+	stem: "libmtkcam_synchelper",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkcam_synchelper.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_sysutils",
+	stem: "libmtkcam_sysutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_sysutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_sysutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_tuning_utils",
+	stem: "libmtkcam_tuning_utils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_tuning_utils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_tuning_utils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcam_ulog",
+	stem: "libmtkcam_ulog",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcam_ulog.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_ulog.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkconfig",
+	stem: "libmtkconfig",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkconfig.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkconfigutils",
+	stem: "libmtkconfigutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkconfigutils.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkcutils",
+	stem: "libmtkcutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkcutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkhardware_legacy",
+	stem: "libmtkhardware_legacy",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkhardware_legacy.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkhardware_legacy.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtklimiter_vendor",
+	stem: "libmtklimiter_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtklimiter_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtklimiter_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtknetcap",
+	stem: "libmtknetcap",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtknetcap.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtknetutils",
+	stem: "libmtknetutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtknetutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtknetutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkperf_client_vendor",
+	stem: "libmtkperf_client_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkperf_client_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkperf_client_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkproperty",
+	stem: "libmtkproperty",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkproperty.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkproperty.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkrillog",
+	stem: "libmtkrillog",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkrillog.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkrillog.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkrilutils",
+	stem: "libmtkrilutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkrilutils.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkshifter_vendor",
+	stem: "libmtkshifter_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtkshifter_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtkshifter_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtksysutils",
+	stem: "libmtksysutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libmtksysutils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libmtksysutils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtktinyxml",
+	stem: "libmtktinyxml",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtktinyxml.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libmtkutils",
+	stem: "libmtkutils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libmtkutils.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libneuropilot_hal_utils",
+	stem: "libneuropilot_hal_utils",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libneuropilot_hal_utils.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libneuropilot_hal_utils.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libnvram",
+	stem: "libnvram",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libnvram.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libnvram.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libnvram_daemon_callback",
+	stem: "libnvram_daemon_callback",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libnvram_daemon_callback.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libnvram_daemon_callback.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libnvram_platform",
+	stem: "libnvram_platform",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libnvram_platform.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libnvram_platform.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libnvram_sec",
+	stem: "libnvram_sec",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libnvram_sec.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libnvram_sec.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libnvramagentclient",
+	stem: "libnvramagentclient",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libnvramagentclient.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libnvramagentclient.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libperfctl_vendor",
+	stem: "libperfctl_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libperfctl_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libperfctl_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libpowerhal",
+	stem: "libpowerhal",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libpowerhal.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libpowerhal.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libpowerhalwrap_vendor",
+	stem: "libpowerhalwrap_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libpowerhalwrap_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libpowerhalwrap_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libpq_cust_base",
+	stem: "libpq_cust_base",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libpq_cust_base.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libpq_cust_base.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libpq_prot",
+	stem: "libpq_prot",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libpq_prot.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libpq_prot.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libpvi",
+	stem: "libpvi",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libpvi.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libratconfig",
+	stem: "libratconfig",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libratconfig.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libremosaic_wrapper",
+	stem: "libremosaic_wrapper",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libremosaic_wrapper.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libremosaiclib",
+	stem: "libremosaiclib",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libremosaiclib.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_librgbwlightsensor",
+	stem: "librgbwlightsensor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/librgbwlightsensor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/librgbwlightsensor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_librilfusion",
+	stem: "librilfusion",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/librilfusion.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libsensor_custom",
+	stem: "libsensor_custom",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libsensor_custom.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libsensorndkbridge",
+	stem: "libsensorndkbridge",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libsensorndkbridge.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libsensorndkbridge.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libsimaka",
+	stem: "libsimaka",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libsimaka.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libsimaka.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libspeech_enh_lib",
+	stem: "libspeech_enh_lib",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libspeech_enh_lib.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libspeech_enh_lib.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libspeechparser_vendor",
+	stem: "libspeechparser_vendor",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libspeechparser_vendor.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libspeechparser_vendor.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libsrv_um",
+	stem: "libsrv_um",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libsrv_um.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libsrv_um.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libssl-ss",
+	stem: "libssl-ss",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libssl-ss.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libssl-ss.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libstagefright_softomx_plugin",
+	stem: "libstagefright_softomx_plugin",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libstagefright_softomx_plugin.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libstagefrighthw",
+	stem: "libstagefrighthw",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libstagefrighthw.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libstagefrighthw.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libstereoinfoaccessor_vsdof",
+	stem: "libstereoinfoaccessor_vsdof",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libstereoinfoaccessor_vsdof.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libstorage_otp",
+	stem: "libstorage_otp",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libstorage_otp.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libstrongswan",
+	stem: "libstrongswan",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libstrongswan.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libstrongswan.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libsysenv",
+	stem: "libsysenv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libsysenv.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libsysenv.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libthermalalgo",
+	stem: "libthermalalgo",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libthermalalgo.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libthha",
+	stem: "libthha",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libthha.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libthha.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libtinyxml",
+	stem: "libtinyxml",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libtinyxml.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libtinyxml.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libtqvalidate",
+	stem: "libtqvalidate",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libtqvalidate.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libtqvalidate.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libudf",
+	stem: "libudf",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libudf.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libudf.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libufwriter",
+	stem: "libufwriter",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libufwriter.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libufwriter.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libusc",
+	stem: "libusc",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libusc.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libusc.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libutinterface_custom_md",
+	stem: "libutinterface_custom_md",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libutinterface_custom_md.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libutinterface_custom_md.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libutinterface_md",
+	stem: "libutinterface_md",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libutinterface_md.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libutinterface_md.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvc1dec_sa.ca7",
+	stem: "libvc1dec_sa.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvc1dec_sa.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvcodec_oal",
+	stem: "libvcodec_oal",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libvcodec_oal.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libvcodec_oal.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvcodec_utility",
+	stem: "libvcodec_utility",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libvcodec_utility.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libvcodec_utility.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvcodecdrv",
+	stem: "libvcodecdrv",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvcodecdrv.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libverno",
+	stem: "libverno",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libverno.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libverno.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvolte_core_shr",
+	stem: "libvolte_core_shr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvolte_core_shr.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvolte_xdmc_shr",
+	stem: "libvolte_xdmc_shr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvolte_xdmc_shr.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvp8dec_sa.ca7",
+	stem: "libvp8dec_sa.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvp8dec_sa.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvp9dec_sa.ca7",
+	stem: "libvp9dec_sa.ca7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvp9dec_sa.ca7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvpx",
+	stem: "libvpx",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvpx.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libvt_custom",
+	stem: "libvt_custom",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libvt_custom.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libwapi",
+	stem: "libwapi",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libwapi.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libwapi.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libwifi-hal",
+	stem: "libwifi-hal",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libwifi-hal.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libwifitest",
+	stem: "libwifitest",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libwifitest.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libwo",
+	stem: "libwo",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libwo.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libwo.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libwpa_client",
+	stem: "libwpa_client",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libwpa_client.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libwpa_client.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libwpfa",
+	stem: "libwpfa",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libwpfa.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libwvhidl",
+	stem: "libwvhidl",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/libwvhidl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/libwvhidl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ov2680_mipi_raw_IdxMgr",
+	stem: "ov2680_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ov2680_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ov2680_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ov2680_mipi_raw_tuning",
+	stem: "ov2680_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ov2680_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ov2680_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ov8858_mipi_raw_IdxMgr",
+	stem: "ov8858_mipi_raw_IdxMgr",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ov8858_mipi_raw_IdxMgr.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ov8858_mipi_raw_IdxMgr.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_ov8858_mipi_raw_tuning",
+	stem: "ov8858_mipi_raw_tuning",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/ov8858_mipi_raw_tuning.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/ov8858_mipi_raw_tuning.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.atci_1.0",
+	stem: "vendor.mediatek.hardware.atci@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.atci@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.audio_5.1",
+	stem: "vendor.mediatek.hardware.audio@5.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.audio@5.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.audio@5.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.camera.atms_1.0",
+	stem: "vendor.mediatek.hardware.camera.atms@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.camera.atms@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.camera.bgservice_1.0",
+	stem: "vendor.mediatek.hardware.camera.bgservice@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.camera.bgservice@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.camera.bgservice@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.camera.bgservice_1.1",
+	stem: "vendor.mediatek.hardware.camera.bgservice@1.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.camera.bgservice@1.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.camera.bgservice@1.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.camera.frhandler_1.0",
+	stem: "vendor.mediatek.hardware.camera.frhandler@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.camera.frhandler@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.camera.lomoeffect_1.0",
+	stem: "vendor.mediatek.hardware.camera.lomoeffect@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.camera.lomoeffect@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.camera.postproc_1.0",
+	stem: "vendor.mediatek.hardware.camera.postproc@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.camera.postproc@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.camera.security_1.0",
+	stem: "vendor.mediatek.hardware.camera.security@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.clientapi_1.0",
+	stem: "vendor.mediatek.hardware.clientapi@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.clientapi@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.engineermode_1.0",
+	stem: "vendor.mediatek.hardware.engineermode@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.engineermode@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.engineermode_1.1",
+	stem: "vendor.mediatek.hardware.engineermode@1.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.engineermode@1.1.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.engineermode_1.2",
+	stem: "vendor.mediatek.hardware.engineermode@1.2",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.engineermode@1.2.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.gpu_1.0",
+	stem: "vendor.mediatek.hardware.gpu@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.gpu@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.gpu@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.lbs_1.0",
+	stem: "vendor.mediatek.hardware.lbs@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.lbs@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.log_1.0",
+	stem: "vendor.mediatek.hardware.log@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.log@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mdmonitor_1.0",
+	stem: "vendor.mediatek.hardware.mdmonitor@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mdmonitor@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mms_1.0",
+	stem: "vendor.mediatek.hardware.mms@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mms@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mms@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mms_1.1",
+	stem: "vendor.mediatek.hardware.mms@1.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mms@1.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mms@1.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mms_1.2",
+	stem: "vendor.mediatek.hardware.mms@1.2",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mms@1.2.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mms@1.2.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mms_1.3",
+	stem: "vendor.mediatek.hardware.mms@1.3",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mms@1.3.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mms@1.3.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mms_1.4",
+	stem: "vendor.mediatek.hardware.mms@1.4",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mms@1.4.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mms@1.4.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mms_1.5",
+	stem: "vendor.mediatek.hardware.mms@1.5",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mms@1.5.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mms@1.5.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkcodecservice_1.1",
+	stem: "vendor.mediatek.hardware.mtkcodecservice@1.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mtkcodecservice@1.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkcodecservice@1.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkpower_1.0",
+	stem: "vendor.mediatek.hardware.mtkpower@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.mtkpower@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.0",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.1",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.1.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.2",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.2",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.2.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.3",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.3",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.3.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.4",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.4",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.4.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.5",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.5",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.5.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.6",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.6",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.6.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.7",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.7",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.7.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.8",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.8",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.8.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.mtkradioex_1.9",
+	stem: "vendor.mediatek.hardware.mtkradioex@1.9",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@1.9.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.netdagent_1.0",
+	stem: "vendor.mediatek.hardware.netdagent@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.netdagent@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.nvram_1.0",
+	stem: "vendor.mediatek.hardware.nvram@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.nvram@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.nvram_1.1",
+	stem: "vendor.mediatek.hardware.nvram@1.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.nvram@1.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.power_2.0",
+	stem: "vendor.mediatek.hardware.power@2.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.power@2.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.power@2.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.power_2.1",
+	stem: "vendor.mediatek.hardware.power@2.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.power@2.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.power@2.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.pplagent_1.0",
+	stem: "vendor.mediatek.hardware.pplagent@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.pplagent@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.pq_2.0",
+	stem: "vendor.mediatek.hardware.pq@2.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.pq@2.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.pq@2.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.pq_2.1",
+	stem: "vendor.mediatek.hardware.pq@2.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.pq@2.1.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.pq@2.1.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.pq_2.2",
+	stem: "vendor.mediatek.hardware.pq@2.2",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.pq@2.2.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.pq@2.2.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.pq_2.3",
+	stem: "vendor.mediatek.hardware.pq@2.3",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.pq@2.3.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.pq@2.3.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.videotelephony_1.0",
+	stem: "vendor.mediatek.hardware.videotelephony@1.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.mediatek.hardware.videotelephony@1.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.videotelephony@1.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.wifi.supplicant_2.0",
+	stem: "vendor.mediatek.hardware.wifi.supplicant@2.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.wifi.supplicant@2.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.mediatek.hardware.wifi.supplicant_2.1",
+	stem: "vendor.mediatek.hardware.wifi.supplicant@2.1",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.wifi.supplicant@2.1.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_vendor.microtrust.hardware.capi_2.0",
+	stem: "vendor.microtrust.hardware.capi@2.0",
+	owner: "acer",
+	soc_specific: true,
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/vendor.microtrust.hardware.capi@2.0.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/vendor.microtrust.hardware.capi@2.0.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_egl_libEGL_mtk",
+	stem: "libEGL_mtk",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "egl",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/egl/libEGL_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/egl/libEGL_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_egl_libGLES_meow",
+	stem: "libGLES_meow",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "egl",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/egl/libGLES_meow.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/egl/libGLES_meow.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_egl_libGLESv1_CM_mtk",
+	stem: "libGLESv1_CM_mtk",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "egl",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/egl/libGLESv1_CM_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/egl/libGLESv1_CM_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_egl_libGLESv2_mtk",
+	stem: "libGLESv2_mtk",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "egl",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/egl/libGLESv2_mtk.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/egl/libGLESv2_mtk.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_egl_libMEOW_trace",
+	stem: "libMEOW_trace",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "egl",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/egl/libMEOW_trace.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/egl/libMEOW_trace.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.audio.effect_5.0-impl",
+	stem: "android.hardware.audio.effect@5.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.audio.effect@5.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.audio.effect@5.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.drm_1.0-impl",
+	stem: "android.hardware.drm@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/hw/android.hardware.drm@1.0-impl.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.gatekeeper_1.0-impl",
+	stem: "android.hardware.gatekeeper@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.gatekeeper@1.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.graphics.allocator_2.0-impl",
+	stem: "android.hardware.graphics.allocator@2.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.allocator@2.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.graphics.composer_2.1-impl",
+	stem: "android.hardware.graphics.composer@2.1-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.composer@2.1-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.composer@2.1-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.graphics.mapper_2.0-impl-2.1",
+	stem: "android.hardware.graphics.mapper@2.0-impl-2.1",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.memtrack_1.0-impl",
+	stem: "android.hardware.memtrack@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.memtrack@1.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.memtrack@1.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.renderscript_1.0-impl",
+	stem: "android.hardware.renderscript@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.renderscript@1.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.thermal_1.0-impl",
+	stem: "android.hardware.thermal@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.thermal@1.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.thermal@1.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.vibrator_1.0-impl",
+	stem: "android.hardware.vibrator@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.vibrator@1.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.vibrator@1.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio.bluetooth.default",
+	stem: "audio.bluetooth.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio.bluetooth.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.bluetooth.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio.primary.default",
+	stem: "audio.primary.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio.primary.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.primary.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio.primary.mt6761",
+	stem: "audio.primary.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio.primary.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.primary.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio.r_submix.default",
+	stem: "audio.r_submix.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio.r_submix.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.r_submix.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio.r_submix.mt6761",
+	stem: "audio.r_submix.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio.r_submix.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.r_submix.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio.usb.default",
+	stem: "audio.usb.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio.usb.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.usb.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio.usb.mt6761",
+	stem: "audio.usb.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio.usb.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.usb.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_audio_policy.stub",
+	stem: "audio_policy.stub",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/audio_policy.stub.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio_policy.stub.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_flp.default",
+	stem: "flp.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/flp.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/flp.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_gatekeeper.default",
+	stem: "gatekeeper.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/gatekeeper.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/gatekeeper.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_gps.default",
+	stem: "gps.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/gps.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/gps.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_gralloc.default",
+	stem: "gralloc.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/gralloc.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/gralloc.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_gralloc.mt6761",
+	stem: "gralloc.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/gralloc.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/gralloc.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_hwcomposer.drm",
+	stem: "hwcomposer.drm",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/hw/hwcomposer.drm.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_keystore.mt6761",
+	stem: "keystore.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/keystore.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/keystore.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_kmsetkey.default",
+	stem: "kmsetkey.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/kmsetkey.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/kmsetkey.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_kmsetkey.mt6761",
+	stem: "kmsetkey.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/kmsetkey.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/kmsetkey.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_libSoftGatekeeper",
+	stem: "libSoftGatekeeper",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/libSoftGatekeeper.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/libSoftGatekeeper.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_lights.mt6761",
+	stem: "lights.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/lights.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/lights.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_local_time.default",
+	stem: "local_time.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/local_time.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/local_time.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_memtrack.mt6761",
+	stem: "memtrack.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/memtrack.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/memtrack.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_power.default",
+	stem: "power.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/power.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/power.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_power.mt6761",
+	stem: "power.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/power.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/power.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_sensors.mt6761",
+	stem: "sensors.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/hw/sensors.mt6761.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_sound_trigger.primary.mt6761",
+	stem: "sound_trigger.primary.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/sound_trigger.primary.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/sound_trigger.primary.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_thermal.mt6761",
+	stem: "thermal.mt6761",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/thermal.mt6761.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/thermal.mt6761.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.camera.bgservice_1.1-impl",
+	stem: "vendor.mediatek.hardware.camera.bgservice@1.1-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.camera.lomoeffect_1.0-impl",
+	stem: "vendor.mediatek.hardware.camera.lomoeffect@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.lomoeffect@1.0-impl.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.mms_1.5-impl",
+	stem: "vendor.mediatek.hardware.mms@1.5-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.mms@1.5-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.mms@1.5-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.mtkcodecservice_1.1-impl",
+	stem: "vendor.mediatek.hardware.mtkcodecservice@1.1-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.mtkcodecservice@1.1-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.mtkcodecservice@1.1-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.mtkpower_1.0-impl",
+	stem: "vendor.mediatek.hardware.mtkpower@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.mtkpower@1.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.mtkpower@1.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.nvram_1.1-impl",
+	stem: "vendor.mediatek.hardware.nvram@1.1-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.nvram@1.1-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.power_2.1-impl",
+	stem: "vendor.mediatek.hardware.power@2.1-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.power@2.1-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.power@2.1-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.pq_2.3-impl",
+	stem: "vendor.mediatek.hardware.pq@2.3-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.pq@2.3-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.pq@2.3-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vendor.mediatek.hardware.videotelephony_1.0-impl",
+	stem: "vendor.mediatek.hardware.videotelephony@1.0-impl",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vendor.mediatek.hardware.videotelephony@1.0-impl.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.mediatek.hardware.videotelephony@1.0-impl.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_vibrator.default",
+	stem: "vibrator.default",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/vibrator.default.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/vibrator.default.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_mediacas_libclearkeycasplugin",
+	stem: "libclearkeycasplugin",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "mediacas",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/mediacas/libclearkeycasplugin.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/mediacas/libclearkeycasplugin.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_mediadrm_libdrmclearkeyplugin",
+	stem: "libdrmclearkeyplugin",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "mediadrm",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_mediadrm_libmockdrmcryptoplugin",
+	stem: "libmockdrmcryptoplugin",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "mediadrm",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/mediadrm/libmockdrmcryptoplugin.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_mediadrm_libwvdrmengine",
+	stem: "libwvdrmengine",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "mediadrm",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/mediadrm/libwvdrmengine.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/mediadrm/libwvdrmengine.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_soundfx_libdynproc",
+	stem: "libdynproc",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "soundfx",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/soundfx/libdynproc.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/soundfx/libdynproc.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}

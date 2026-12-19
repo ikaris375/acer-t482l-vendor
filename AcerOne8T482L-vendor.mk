@@ -902,4 +902,12 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_vendor.mediatek.hardware.power_2.1-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.pq_2.3-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.videotelephony_1.0-impl \
-    t482l_vendor_mediadrm_libwvdrmengine
+    t482l_vendor_mediadrm_libwvdrmengine \
+    t482l_vendor_libhidltransport \
+    t482l_vendor_libhwbinder \
+    t482l_vendor_android.hardware.drm_1.0 \
+    t482l_vendor_android.hardware.power_1.0 \
+    t482l_vendor_android.hardware.radio_1.2 \
+    t482l_vendor_android.hardware.bluetooth.a2dp_1.0 \
+    t482l_vendor_libdumpstateutil \
+    t482l_vendor_libssl

@@ -3192,26 +3192,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_libladder",
-	stem: "libladder",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/libladder.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/libladder.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_liblpcnr",
 	stem: "liblpcnr",
 	owner: "acer",
@@ -7019,6 +6999,19 @@ cc_prebuilt_library_shared {
 	owner: "acer",
 	compile_multilib: "64",
 	srcs: ["proprietary/vendor/lib64/android.hardware.bluetooth.a2dp@1.0.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_libgatekeeper",
+	stem: "libgatekeeper",
+	owner: "acer",
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/libgatekeeper.so"],
 	check_elf_files: false,
 	strip: {
 		none: true,

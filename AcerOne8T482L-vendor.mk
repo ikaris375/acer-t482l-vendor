@@ -680,7 +680,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_libjpeg-alpha_vendor \
     t482l_vendor_libkmsetkey \
     t482l_vendor_libksensor \
-    t482l_vendor_libladder \
     t482l_vendor_liblpcnr \
     t482l_vendor_libmemsic \
     t482l_vendor_libmemtrack_GL \
@@ -903,4 +902,5 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_vendor.mediatek.hardware.pq_2.3-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.videotelephony_1.0-impl \
     t482l_vendor_mediadrm_libwvdrmengine \
-    t482l_vendor_android.hardware.bluetooth.a2dp_1.0
+    t482l_vendor_android.hardware.bluetooth.a2dp_1.0 \
+    t482l_vendor_libgatekeeper

@@ -878,7 +878,6 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_audio.r_submix.mt6761 \
     t482l_vendor_hw_audio.usb.mt6761 \
     t482l_vendor_hw_flp.default \
-    t482l_vendor_hw_gatekeeper.default \
     t482l_vendor_hw_gps.default \
     t482l_vendor_hw_gralloc.mt6761 \
     t482l_vendor_hw_hwcomposer.drm \
@@ -902,5 +901,4 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_vendor.mediatek.hardware.pq_2.3-impl \
     t482l_vendor_hw_vendor.mediatek.hardware.videotelephony_1.0-impl \
     t482l_vendor_mediadrm_libwvdrmengine \
-    t482l_vendor_android.hardware.bluetooth.a2dp_1.0 \
-    t482l_vendor_libgatekeeper
+    t482l_vendor_android.hardware.bluetooth.a2dp_1.0

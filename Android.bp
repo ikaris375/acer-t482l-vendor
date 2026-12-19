@@ -6511,27 +6511,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_gatekeeper.default",
-	stem: "gatekeeper.default",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/gatekeeper.default.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/gatekeeper.default.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_gps.default",
 	stem: "gps.default",
 	owner: "acer",
@@ -6999,19 +6978,6 @@ cc_prebuilt_library_shared {
 	owner: "acer",
 	compile_multilib: "64",
 	srcs: ["proprietary/vendor/lib64/android.hardware.bluetooth.a2dp@1.0.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "t482l_vendor_libgatekeeper",
-	stem: "libgatekeeper",
-	owner: "acer",
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libgatekeeper.so"],
 	check_elf_files: false,
 	strip: {
 		none: true,

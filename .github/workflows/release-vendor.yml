@@ -49,8 +49,8 @@ jobs:
           DEV_SHA="$(git -C device/acer/t482l rev-parse --short HEAD)"
           KERN_SHA="$(git -C kernel/acer/mt6761 rev-parse --short HEAD)"
           TAG="lineage-23.0-vendor-${SHORT_SHA}"
-          ARCHIVE="/tmp/vendor-t482l-lineage-23.0-${SHORT_SHA}.img.zst"
-          zstd -T0 -19 -f "$OUT_IMG" -o "$ARCHIVE"
+          ARCHIVE="/tmp/vendor.img"
+          cp -f "$OUT_IMG" "$ARCHIVE"
           SHA256="$(sha256sum "$ARCHIVE" | awk '{print $1}')"
           {
             echo "tag=$TAG"
@@ -63,7 +63,7 @@ jobs:
           - **Vendor:** \`ikaris375/acer-t482l-vendor\` (\`${SHORT_SHA}\`)
           - **Device:** \`ikaris375/acer-one-8-t482l-device-tree\` (\`${DEV_SHA}\`)
           - **Kernel:** \`ikaris375/acer-one-8-t482l-mainline-kernel\` (\`${KERN_SHA}\`, Linux \`6.5.0-rc3\`)
-          - **Archive SHA-256:** \`${SHA256}\`
+          - **\`vendor.img\` SHA-256:** \`${SHA256}\`
 
           ### Included Highlights
           - Mainline \`mediatek-drm\` + PowerVR Rogue GE8300 (\`hwcomposer.drm.so\` on \`/dev/dri/card1\`)

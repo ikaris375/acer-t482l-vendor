@@ -1,0 +1,82 @@
+name: Build and Release Vendor Image (LineageOS 23.0)
+
+on:
+  push:
+    branches:
+      - lineage-23.0-mainline
+    paths-ignore:
+      - 'README.md'
+      - '.github/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-vendor:
+    runs-on: self-hosted
+    env:
+      ROM_DIR: /home/ubuntu/ikaris-build-here
+    steps:
+      - name: Sync device, vendor, and kernel trees
+        run: |
+          cd "$ROM_DIR"
+          git -C device/acer/t482l fetch https://github.com/ikaris375/acer-one-8-t482l-device-tree.git lineage-23.0-mainline
+          git -C device/acer/t482l reset --hard FETCH_HEAD
+          git -C vendor/acer/AcerOne8T482L fetch https://github.com/ikaris375/acer-t482l-vendor.git lineage-23.0-mainline
+          git -C vendor/acer/AcerOne8T482L reset --hard FETCH_HEAD
+          git -C kernel/acer/mt6761 fetch https://github.com/ikaris375/acer-one-8-t482l-mainline-kernel.git 6.5.0-rc3
+          git -C kernel/acer/mt6761 reset --hard FETCH_HEAD
+
+      - name: Build vendor.img
+        run: |
+          set -eo pipefail
+          cd "$ROM_DIR"
+          bash -lc '
+            rbe_auto "$ROM_DIR"
+            source build/envsetup.sh
+            breakfast t482l userdebug
+            mka vendorimage
+          '
+
+      - name: Package vendor.img and generate release notes
+        id: pkg
+        run: |
+          cd "$ROM_DIR"
+          OUT_IMG="out/target/product/t482l/vendor.img"
+          [ -f "$OUT_IMG" ]
+          SHORT_SHA="$(git -C vendor/acer/AcerOne8T482L rev-parse --short HEAD)"
+          DEV_SHA="$(git -C device/acer/t482l rev-parse --short HEAD)"
+          KERN_SHA="$(git -C kernel/acer/mt6761 rev-parse --short HEAD)"
+          TAG="lineage-23.0-vendor-${SHORT_SHA}"
+          ARCHIVE="/tmp/vendor-t482l-lineage-23.0-${SHORT_SHA}.img.zst"
+          zstd -T0 -19 -f "$OUT_IMG" -o "$ARCHIVE"
+          SHA256="$(sha256sum "$ARCHIVE" | awk '{print $1}')"
+          {
+            echo "tag=$TAG"
+            echo "archive=$ARCHIVE"
+          } >> "$GITHUB_OUTPUT"
+          cat > /tmp/vendor_release_notes.md <<EOF
+          ## Acer One 8 T4-82L (`t482l`) — LineageOS 23.0 (Android 16) Vendor Image
+
+          Built from \`mka vendorimage\` on \`lineage-23.0-mainline\`:
+          - **Vendor:** \`ikaris375/acer-t482l-vendor\` (\`${SHORT_SHA}\`)
+          - **Device:** \`ikaris375/acer-one-8-t482l-device-tree\` (\`${DEV_SHA}\`)
+          - **Kernel:** \`ikaris375/acer-one-8-t482l-mainline-kernel\` (\`${KERN_SHA}\`, Linux \`6.5.0-rc3\`)
+          - **Archive SHA-256:** \`${SHA256}\`
+
+          ### Included Highlights
+          - Mainline \`mediatek-drm\` + PowerVR Rogue GE8300 (\`hwcomposer.drm.so\` on \`/dev/dri/card1\`)
+          - VNDK 29 compatibility libs (\`libhidltransport.so\`, \`libhwbinder.so\`, \`android.hardware.drm@1.0.so\`, etc.)
+          - Source-built HALs: \`health@2.1\`, \`gatekeeper@1.0\`, \`light@2.0\`, \`audio@7.0\`, \`graphics.allocator@2.0\`, \`graphics.composer@2.1\`
+          - Split logical \`super\` fstab (\`system\`, \`vendor\`, \`product\`) + \`1 GiB\` LZ4 \`zram0\`
+          EOF
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.pkg.outputs.tag }}
+          target_commitish: lineage-23.0-mainline
+          name: "LineageOS 23.0 Vendor (${{ github.sha }})"
+          body_path: /tmp/vendor_release_notes.md
+          files: ${{ steps.pkg.outputs.archive }}

@@ -16,7 +16,7 @@ jobs:
   build-vendor:
     runs-on: self-hosted
     env:
-      ROM_DIR: /home/ubuntu/ikaris-build-here
+      ROM_DIR: /mnt/data/u5007448380/rom
     steps:
       - name: Sync device, vendor, and kernel trees
         run: |

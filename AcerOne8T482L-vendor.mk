@@ -888,6 +888,7 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_lights.mt6761 \
     t482l_vendor_hw_memtrack.mt6761 \
     t482l_vendor_hw_power.mt6761 \
+    t482l_vendor_hw_android.hardware.gnss_2.0-impl-mediatek \
     t482l_vendor_hw_sensors.mt6761 \
     t482l_vendor_hw_sound_trigger.primary.mt6761 \
     t482l_vendor_hw_thermal.mt6761 \

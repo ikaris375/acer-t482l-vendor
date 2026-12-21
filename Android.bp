@@ -6729,11 +6729,11 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
 	name: "t482l_vendor_libwifi-hal",
-	stem: "libwifi-hal",
+	stem: "libwifi-hmt",
 	owner: "acer",
 	soc_specific: true,
 	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libwifi-hal.so"],
+	srcs: ["proprietary/vendor/lib64/libwifi-hmt.so"],
 	check_elf_files: false,
 	strip: {
 		none: true,

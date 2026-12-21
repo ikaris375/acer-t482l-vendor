@@ -6728,19 +6728,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_libwifi-hal",
-	stem: "libwifi-hal",
-	owner: "acer",
-	soc_specific: true,
-	compile_multilib: "64",
-	srcs: ["proprietary/vendor/lib64/libwifi-hal.so"],
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_android.hardware.gnss_2.0-impl-mediatek",
 	stem: "android.hardware.gnss@2.0-impl-mediatek",
 	owner: "acer",

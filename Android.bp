@@ -6427,27 +6427,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "t482l_vendor_hw_audio.primary.mt6761",
-	stem: "audio.primary.mt6761",
-	owner: "acer",
-	soc_specific: true,
-	relative_install_path: "hw",
-	compile_multilib: "both",
-	multilib: {
-		lib32: {
-			srcs: ["proprietary/vendor/lib/hw/audio.primary.mt6761.so"],
-		},
-		lib64: {
-			srcs: ["proprietary/vendor/lib64/hw/audio.primary.mt6761.so"],
-		},
-	},
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-}
-
-cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_audio.r_submix.mt6761",
 	stem: "audio.r_submix.mt6761",
 	owner: "acer",

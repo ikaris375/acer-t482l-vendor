@@ -16,7 +16,7 @@ jobs:
   build-vendor:
     runs-on: self-hosted
     env:
-      ROM_DIR: /mnt/data/u5007448380/rom
+      ROM_DIR: /home/chosu/ikaris/rom
     steps:
       - name: Sync device, vendor, and kernel trees
         run: |
@@ -30,13 +30,17 @@ jobs:
 
       - name: Build vendor.img
         run: |
-          set -eo pipefail
+          set -o pipefail
           cd "$ROM_DIR"
-          bash -lc '
-            rbe_auto "$ROM_DIR"
-            source build/envsetup.sh
+          bash -i -c '
+            set -o pipefail
+            rbe_auto "'"$ROM_DIR"'"
+            if [ "${USE_RBE:-0}" != "1" ]; then
+              echo "ERROR: rbe_auto did not enable RBE; aborting."
+              exit 1
+            fi
             breakfast t482l userdebug
-            mka vendorimage
+            mka vendorimage -j"${NINJA_REMOTE_NUM_JOBS:-150}"
           '
 
       - name: Package vendor.img and generate release notes
@@ -52,23 +56,28 @@ jobs:
           ARCHIVE="/tmp/vendor.img"
           cp -f "$OUT_IMG" "$ARCHIVE"
           SHA256="$(sha256sum "$ARCHIVE" | awk '{print $1}')"
+          SIZE_BYTES="$(stat -c%s "$ARCHIVE")"
           {
             echo "tag=$TAG"
             echo "archive=$ARCHIVE"
           } >> "$GITHUB_OUTPUT"
           cat > /tmp/vendor_release_notes.md <<EOF
-          ## Acer One 8 T4-82L (`t482l`) — LineageOS 23.0 (Android 16) Vendor Image
+          ## Acer One 8 T4-82L (\`t482l\`) — LineageOS 23.0 (Android 16) Vendor Image
 
           Built from \`mka vendorimage\` on \`lineage-23.0-mainline\`:
           - **Vendor:** \`ikaris375/acer-t482l-vendor\` (\`${SHORT_SHA}\`)
           - **Device:** \`ikaris375/acer-one-8-t482l-device-tree\` (\`${DEV_SHA}\`)
           - **Kernel:** \`ikaris375/acer-one-8-t482l-mainline-kernel\` (\`${KERN_SHA}\`, Linux \`6.5.0-rc3\`)
+          - **\`vendor.img\` size:** \`${SIZE_BYTES}\` bytes
           - **\`vendor.img\` SHA-256:** \`${SHA256}\`
 
           ### Included Highlights
+          - Added \`android.hardware.camera.provider@2.4-impl-mediatek.so\` (64-bit) to fix \`Number of camera devices: 0\` and unlock Camera + Quick Settings Torch tile (paired with \`libcamera_metadata.vendor\` in device tree)
+          - Added \`android.hardware.bluetooth.audio@2.0-impl-mediatek.so\` (32+64-bit) to satisfy \`hwservicemanager\` and stop 1/sec log spam
+          - Preloads \`libcam_propertymap_shim.so\` via \`camerahalserver.rc\` for \`libmtkcam_stdutils.so\` / \`libaedv.so\`
+          - Drops incompatible \`thermal_manager\` and \`init.thermal_manager.rc\`
           - Mainline \`mediatek-drm\` + PowerVR Rogue GE8300 (\`hwcomposer.drm.so\` on \`/dev/dri/card1\`)
-          - VNDK 29 compatibility libs (\`libhidltransport.so\`, \`libhwbinder.so\`, \`android.hardware.drm@1.0.so\`, etc.)
-          - Source-built HALs: \`health@2.1\`, \`gatekeeper@1.0\`, \`light@2.0\`, \`audio@7.0\`, \`graphics.allocator@2.0\`, \`graphics.composer@2.1\`
+          - VNDK 29 compatibility libs + source-built \`health@2.1\`, \`gatekeeper@1.0\`, \`light@2.0\`, \`audio@7.0\`, \`graphics.allocator@2.0\`, \`graphics.composer@2.1\`
           - Split logical \`super\` fstab (\`system\`, \`vendor\`, \`product\`) + \`1 GiB\` LZ4 \`zram0\`
           EOF
 

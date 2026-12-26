@@ -6,3 +6,8 @@
 - **Error:** `thermal_manager` exited with status 255 on boot because `/proc/mtktz/` does not exist on Linux 6.5 mainline.
 - **Fix:** Removed `thermal_manager` and `init.thermal_manager.rc` from `AcerOne8T482L-vendor.mk`.
 - **Validation:** Verified `camerahalserver.rc` and `AcerOne8T482L-vendor.mk` diffs locally; full ROM compilation and on-device camera/thermal verification remain pending until the build server is available for `v30`.
+
+## 2026-12-27 (`v41` camera provider & BT audio HALs)
+- **Error:** `camerahalserver` logged `Could not get passthrough implementation for android.hardware.camera.provider@2.4::ICameraProvider/internal/0` (`Number of camera devices: 0`, also disabling the Quick Settings Torch tile), and `hwservicemanager` logged `Could not find 'android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvidersFactory/default'` every second.
+- **Fix:** Added `proprietary/vendor/lib64/hw/android.hardware.camera.provider@2.4-impl-mediatek.so` (`compile_multilib: "64"`) and `proprietary/vendor/lib{,64}/hw/android.hardware.bluetooth.audio@2.0-impl-mediatek.so` (`compile_multilib: "both"`) from `extract_mainline` into `Android.bp` and `AcerOne8T482L-vendor.mk` (paired with `libcamera_metadata.vendor`, `android.hardware.audio.common@5.0.vendor`, and `android.hardware.bluetooth.audio@2.0.vendor` in `device/acer/t482l/device.mk`).
+- **Validation:** Pending `v41` server build and on-device camera/torch/BT audio testing.

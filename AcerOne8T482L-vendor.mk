@@ -876,6 +876,8 @@ PRODUCT_PACKAGES += \
     t482l_vendor_hw_memtrack.mt6761 \
     t482l_vendor_hw_power.mt6761 \
     t482l_vendor_hw_android.hardware.bluetooth_1.0-impl-mediatek \
+    t482l_vendor_hw_android.hardware.bluetooth.audio_2.0-impl-mediatek \
+    t482l_vendor_hw_android.hardware.camera.provider_2.4-impl-mediatek \
     t482l_vendor_hw_android.hardware.gnss_2.0-impl-mediatek \
     t482l_vendor_libwifi-hal \
     t482l_vendor_hw_sensors.mt6761 \

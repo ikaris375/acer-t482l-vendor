@@ -6790,6 +6790,41 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.camera.provider_2.4-impl-mediatek",
+	stem: "android.hardware.camera.provider@2.4-impl-mediatek",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "64",
+	srcs: ["proprietary/vendor/lib64/hw/android.hardware.camera.provider@2.4-impl-mediatek.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "t482l_vendor_hw_android.hardware.bluetooth.audio_2.0-impl-mediatek",
+	stem: "android.hardware.bluetooth.audio@2.0-impl-mediatek",
+	owner: "acer",
+	soc_specific: true,
+	relative_install_path: "hw",
+	compile_multilib: "both",
+	multilib: {
+		lib32: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.bluetooth.audio@2.0-impl-mediatek.so"],
+		},
+		lib64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.bluetooth.audio@2.0-impl-mediatek.so"],
+		},
+	},
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
 	name: "t482l_vendor_hw_vendor.mediatek.hardware.camera.bgservice_1.1-impl",
 	stem: "vendor.mediatek.hardware.camera.bgservice@1.1-impl",
 	owner: "acer",
